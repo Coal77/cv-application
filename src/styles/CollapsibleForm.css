@@ -1,0 +1,125 @@
+.form-section {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1.5rem;
+    width: 100%;
+    max-width: 460px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    font-family: system-ui, -apple-system, sans-serif;
+    box-sizing: border-box;
+}
+
+.form-section h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+.form-section hr {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 0 0 1rem;
+}
+
+.form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.form-section label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.form-section input,
+.form-section textarea {
+    padding: 0.55rem 0.75rem;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: #111827;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-section textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.form-section input:focus,
+.form-section textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.form-section button {
+    align-self: flex-start;
+    padding: 0.5rem 1.1rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.form-section button[type="submit"] {
+    margin-top: 0.25rem;
+    background-color: #2563eb;
+}
+
+.form-section button[type="submit"]:hover {
+    background-color: #1d4ed8;
+}
+
+.collapsed-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.collapsed-section p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #4b5563;
+}
+
+.collapsed-section button[type="button"] {
+    background-color: #16a34a;
+}
+
+.collapsed-section button[type="button"]:hover {
+    background-color: #15803d;
+}
+
+.personal-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.personal-summary h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #111827;
+}
+
+.personal-summary p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #4b5563;
+}
